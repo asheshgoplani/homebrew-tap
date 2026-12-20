@@ -5,23 +5,23 @@
 class AgentDeck < Formula
   desc "Terminal session manager for AI coding agents"
   homepage "https://github.com/asheshgoplani/agent-deck"
-  version "1.16.45"
+  version "1.16.46"
   license "MIT"
 
   depends_on "tmux"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.45/agent-deck_1.16.45_darwin_amd64.tar.gz"
-      sha256 "a8d4047669f495b108128db1c04a2f0fb1c2f394f782f21eeab914021d037303"
+      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.46/agent-deck_1.16.46_darwin_amd64.tar.gz"
+      sha256 "93782b71756400b6e77c091aaa9f8feb30d04277dd495da7d3540be924e8b5a8"
 
       define_method(:install) do
         bin.install "agent-deck"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.45/agent-deck_1.16.45_darwin_arm64.tar.gz"
-      sha256 "445c97dafbf9a8784c69bb37fec7df30b50fd4418cefcc8ee7b183b371d52c8e"
+      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.46/agent-deck_1.16.46_darwin_arm64.tar.gz"
+      sha256 "a0361070174ba2196db06296e8760bb41d521e849dd0d4bec90b9f8c0f17cd16"
 
       define_method(:install) do
         bin.install "agent-deck"
@@ -31,15 +31,15 @@ class AgentDeck < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.45/agent-deck_1.16.45_linux_amd64.tar.gz"
-      sha256 "76589170139ff277b2b872f948580f135d83b9fc8cb5150df6ac546f420f9335"
+      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.46/agent-deck_1.16.46_linux_amd64.tar.gz"
+      sha256 "c9b1d5ea7525b3ce50301c39c444bbbcf637f66b924fe98de9ec977bdd8cada4"
       define_method(:install) do
         bin.install "agent-deck"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.45/agent-deck_1.16.45_linux_arm64.tar.gz"
-      sha256 "f2da62a6fe99dd47295167ad4fc778202a3eea2ad353c0a7c0a339bad142459b"
+      url "https://github.com/asheshgoplani/agent-deck/releases/download/v1.16.46/agent-deck_1.16.46_linux_arm64.tar.gz"
+      sha256 "4e3a88d11746fc8077e106ecf5ec3da96b96a0f6097b3881f83e2764057716b8"
       define_method(:install) do
         bin.install "agent-deck"
       end
